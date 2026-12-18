@@ -29,3 +29,7 @@ ejemplar.Devolver();
 ejemplar.Reservar("Carla");
 ejemplar.Prestar("Diego");
 ejemplar.Prestar("Carla");
+
+// Cambio 2: tipo de lector EGRESADO, Bs 2 por día.
+multas.Registrar("EGRESADO", new TarifaEgresado());
+Console.WriteLine($"Multa egresado, 5 días: Bs {multas.Multa("EGRESADO", 5):0.00}");
