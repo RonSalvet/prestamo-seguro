@@ -22,3 +22,10 @@ multas.Registrar("EXTERNO", new TarifaExterno());
 Console.WriteLine($"Multa estudiante, 5 días: Bs {multas.Multa("ESTUDIANTE", 5):0.00}");
 Console.WriteLine($"Multa docente, 5 días: Bs {multas.Multa("DOCENTE", 5):0.00}");
 Console.WriteLine($"Multa externo, 5 días: Bs {multas.Multa("EXTERNO", 5):0.00}");
+
+// Cambio 1: estado RESERVADO. El ejemplar sigue prestado a Diego.
+ejemplar.Reservar("Carla");
+ejemplar.Devolver();
+ejemplar.Reservar("Carla");
+ejemplar.Prestar("Diego");
+ejemplar.Prestar("Carla");
